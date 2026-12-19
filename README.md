@@ -6,7 +6,7 @@ Full kinematic modeling, singularity analysis, workspace trajectory planning and
 
 Developed for the course **"Robotics I: Analysis, Control and Laboratory"**, taken during the 7th semester at the School of Electrical and Computer Engineering, of the National Technical University of Athens. The course belongs to Flow S (Signals, Automatic Control and Robotics).
 
-## 3Δ Simulation
+## 3D Simulation
 
 <p align="center">
   <img src="animation.gif" width="75%" alt="3D Kinematic Simulation" />
