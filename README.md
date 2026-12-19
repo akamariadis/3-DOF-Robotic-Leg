@@ -8,9 +8,7 @@ Developed for the course **"Robotics I: Analysis, Control and Laboratory"**, tak
 
 ## 🎥 3D Kinematic Simulation
 
-<p align="center">
-  <img src="media/animation.gif" width="75%" alt="3D Kinematic Simulation" />
-</p>
+src="animation.gif"
 
 The end-effector $O_E$ tracks a periodic ($T = 4\text{ s}$), $C^1$-smooth rectilinear trajectory between $P_A$ and $P_B$ on a horizontal plane ($z = -h$), staying strictly within the workspace and away from singularities.
 
