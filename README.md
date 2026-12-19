@@ -11,7 +11,7 @@ Developed for the course **"Robotics I: Analysis, Control and Laboratory"**, tak
 ## 🎥 3D Kinematic Simulation
 
 <!-- Tip: Drag and drop robot_leg_animation.mp4 directly into GitHub's README editor to auto-embed a playable video, or replace the path below with a .gif -->
-> 🎬 **[Watch the 3D Animation (`robot_leg_animation.mp4`)](media/robot_leg_animation.mp4)**
+> 🎬 **[Watch the 3D Animation (`robot_leg_animation.mp4`)](main/robot_leg_animation.mp4)**
 
 The end-effector $O_E$ tracks a periodic ($T = 4\text{ s}$), $C^1$-smooth rectilinear trajectory between $P_A$ and $P_B$ on a horizontal plane ($z = -h$), staying strictly within the workspace and away from singularities.
 
