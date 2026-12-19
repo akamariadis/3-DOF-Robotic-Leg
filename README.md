@@ -1,4 +1,4 @@
-# 3-DOF Robotic Leg — Kinematic Analysis & Simulation
+# 3 DOF Robotic Leg: Kinematic Analysis and Simulation
 
 ![MATLAB](https://img.shields.io/badge/MATLAB-R2026b%2B-0076A8?logo=mathworks&logoColor=white)
 
