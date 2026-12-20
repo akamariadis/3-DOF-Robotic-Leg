@@ -1,3 +1,5 @@
+%% THIS CODE WAS PROVIDED BY THE PROFESSOR
+
 %% *** Robot (kinematic) model parameters *** 
 clear all; 
 close all; 
